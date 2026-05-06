@@ -1,0 +1,14 @@
+#Print a Sentence
+print ("Welcome to the World of Programming!")
+
+#Print a Number
+print (4)
+
+#Next Line after Print
+print ("Hello Python \n")
+
+#Pass multiple argumentsfor printing
+print("Hello", 5)
+
+#End Argument of Print Statement
+print("Welcome to ", end="*")
